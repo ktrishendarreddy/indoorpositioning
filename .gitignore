@@ -12,3 +12,8 @@ env/
 .idea/
 *.swp
 *.swo
+
+# Data and Models
+data/wifi_data_*.csv
+data/backup/
+model/*.pkl
